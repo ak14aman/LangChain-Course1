@@ -2,3 +2,4 @@ GROQ_API_KEY=key
 LANGSMITH_TRACING=true
 LANGSMITH_API_KEY=key
 LANGSMITH_PROJECT=langchain-practice
+LANGSMITH_ENDPOINT=https://aws.api.smith.langchain.com
